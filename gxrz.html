@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>更新日志 | 见证与改变 | MingDynasty</title>
-    <link rel="icon" href="https://MingDynasty1.github.io/000000000000000000.png" type="image/png" />
+    <link rel="icon" href="https://mgdyqwq.com/000000000000000000.png" type="image/png" />
     <style>
         /* 全局样式 */
         * {
@@ -178,6 +178,37 @@
             transform: translateX(26px);
         }
 
+        /* 域名迁移公告条 */
+        .domain-migration-banner {
+            background: linear-gradient(135deg, #8b0000, #d4af37);
+            color: #f8f3e6;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px solid var(--gold-color);
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            line-height: 1.8;
+        }
+
+        .domain-migration-banner code {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem;
+        }
+
+        .domain-migration-banner a {
+            color: #ffd700;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .domain-migration-banner a:hover {
+            color: #fff;
+        }
+
         /* 个人信息卡片样式 */
         .profile-card {
             background: var(--card-bg);
@@ -327,6 +358,15 @@
             display: inline-block;
             width: 1em;
             margin-left: -1em;
+        }
+
+        .changelog-content code {
+            background: var(--code-bg);
+            color: #f8f3e6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem;
         }
 
         .update-type {
@@ -715,10 +755,10 @@
 
     <nav>
         <div class="container">
-            <a href="https://mingdynasty1.github.io/">返回主页</a>
-            <a href="https://mingdynasty1.github.io/OImap.html">主页导航</a>
-            <a href="https://mingdynasty1.github.io/friends/friends.html">友链</a>
-            <a href="https://MingDynasty1.github.io/contact-us-MgDy.html">联系我们</a>
+            <a href="https://mgdyqwq.com/">返回主页</a>
+            <a href="https://mgdyqwq.com/OImap.html">主页导航</a>
+            <a href="https://mgdyqwq.com/friends/friends.html">友链</a>
+            <a href="https://mgdyqwq.com/contact-us-MgDy.html">联系我们</a>
 
             <div class="theme-switch">
                 <label class="theme-switch-label">
@@ -734,11 +774,19 @@
     </nav>
 
     <div class="container">
-        <a href="https://mingdynasty1.github.io/" class="back-btn">← 返回主页</a>
+        <a href="https://mgdyqwq.com/" class="back-btn">← 返回主页</a>
+
+        <!-- 域名迁移公告条 -->
+        <div class="domain-migration-banner">
+            <strong>📢 域名迁移公告：</strong>
+            旧域名 <code>mingdynasty1.github.io</code> 与 <code>mgdyqwq.github.io</code> 已不再维护，
+            今后仅维护 <strong>mgdyqwq.com</strong> 及 <strong>2.mgdyqwq.com</strong>。
+            <a href="https://mgdyqwq.com/">前往新主页 →</a>
+        </div>
 
         <!-- 个人信息卡片 -->
         <div class="profile-card">
-            <img src="https://MingDynasty1.github.io/000000000000000000.png" alt="大明皇帝" class="profile-avatar">
+            <img src="https://mgdyqwq.com/000000000000000000.png" alt="大明皇帝" class="profile-avatar">
             <div class="profile-info">
                 <h2 class="profile-name">MingDynasty</h2>
                 <p class="profile-bio">算法竞赛爱好者 | 前端开发者 | 明朝文化传承者</p>
@@ -769,6 +817,38 @@
             <!-- ==================== 2026年 ==================== -->
             <h2 class="changelog-year">2026年</h2>
 
+            <!-- 2026.10.3 新前端迁移 -->
+            <div class="changelog-item">
+                <div class="changelog-date">2026年10月3日 <span class="update-type type-feature">新功能</span></div>
+                <div class="changelog-content">
+                    <h3>🚀 全新前端上线，域名迁移公告</h3>
+                    <ul>
+                        <li>全新前端正式上线，全面替换旧版页面架构</li>
+                        <li><strong>旧域名 <code>mingdynasty1.github.io</code> 与 <code>mgdyqwq.github.io</code> 已不再维护</strong></li>
+                        <li><strong>今后仅维护新域名 <code>mgdyqwq.com</code> 及 <code>2.mgdyqwq.com</code></strong></li>
+                        <li>所有页面链接已统一指向新域名，旧链接将逐步失效</li>
+                        <li>新版前端优化了加载速度、响应式布局与明朝风格视觉体验</li>
+                        <li>建议用户更新书签，收藏新域名以获取最新内容</li>
+                        <li>大明邮箱等少数服务仍保留原访问入口，不受影响</li>
+                    </ul>
+                    <div class="feature-preview">
+                        <div class="feature-preview-header">
+                            <i class="fas fa-code-branch"></i> 域名迁移公告
+                        </div>
+                        <div class="feature-preview-content">
+                            <p>为提供更稳定、更快速的访问体验，本站已完成全新前端改版与域名迁移。旧的 GitHub Pages 域名已停止维护，请访问新域名：</p>
+                            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
+                                <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🌐 mgdyqwq.com</span>
+                                <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🌐 2.mgdyqwq.com</span>
+                                <span style="background:#dc3545;color:#fff;padding:4px 12px;border-radius:12px;font-size:0.85rem;">❌ mingdynasty1.github.io</span>
+                                <span style="background:#dc3545;color:#fff;padding:4px 12px;border-radius:12px;font-size:0.85rem;">❌ mgdyqwq.github.io</span>
+                            </div>
+                            <a href="https://mgdyqwq.com/" class="feature-link" style="margin-top:15px;">前往新主页 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- 2026.7.22 OI教练模拟器 -->
             <div class="changelog-item">
                 <div class="changelog-date">2026年7月22日 <span class="update-type type-feature">新功能</span></div>
@@ -795,7 +875,7 @@
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">⚡ 实时反馈</span>
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🏆 竞赛模拟</span>
                             </div>
-                            <a href="https://mgdyqwq.github.io/OI_game/" class="feature-link" style="margin-top:15px;">前往体验 →</a>
+                            <a href="https://2.mgdyqwq.com/OI_game/" class="feature-link" style="margin-top:15px;">前往体验 →</a>
                         </div>
                     </div>
                 </div>
@@ -827,7 +907,7 @@
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">💬 互动评论</span>
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🔔 消息通知</span>
                             </div>
-                            <a href="https://mingdynasty1.github.io/" class="feature-link" style="margin-top:15px;">前往登录 →</a>
+                            <a href="https://mgdyqwq.com/sign/in" class="feature-link" style="margin-top:15px;">前往登录 →</a>
                         </div>
                     </div>
                 </div>
@@ -853,7 +933,7 @@
                         </div>
                         <div class="feature-preview-content">
                             <p>大明写字板是一款融合明朝美学与现代编辑功能的在线写作工具，无论是写博客、记笔记还是撰写技术文档，都能获得优雅的书写体验。</p>
-                            <a href="https://mgdyqwq.github.io/note/useful-tips.html" class="feature-link">打开大明写字板 →</a>
+                            <a href="https://2.mgdyqwq.com/note/useful-tips.html" class="feature-link">打开大明写字板 →</a>
                         </div>
                     </div>
                 </div>
@@ -947,7 +1027,7 @@
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🏯 明朝风格</span>
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">📈 积分排名</span>
                             </div>
-                            <a href="https://mingdynasty1.github.io/tank/" class="feature-link" style="margin-top:15px;">进入大明坦克 →</a>
+                            <a href="https://mgdyqwq.com/tank/" class="feature-link" style="margin-top:15px;">进入大明坦克 →</a>
                         </div>
                     </div>
                 </div>
@@ -978,7 +1058,7 @@
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🗺️ 发展历程</span>
                                 <span style="background:var(--accent-color);color:#f8f3e6;padding:4px 12px;border-radius:12px;font-size:0.85rem;">🎯 未来规划</span>
                             </div>
-                            <a href="https://mgdyqwq.github.io/about" class="feature-link" style="margin-top:15px;">访问关于大明 →</a>
+                            <a href="https://2.mgdyqwq.com/about" class="feature-link" style="margin-top:15px;">访问关于大明 →</a>
                         </div>
                     </div>
                 </div>
@@ -1023,7 +1103,7 @@
                                     <p>数字合成挑战</p>
                                 </div>
                             </div>
-                            <a href="https://mingdynasty1.github.io/games/" class="feature-link">进入游戏主页 →</a>
+                            <a href="https://mgdyqwq.com/games/" class="feature-link">进入游戏主页 →</a>
                         </div>
                     </div>
                 </div>
@@ -1048,7 +1128,7 @@
                         </div>
                         <div class="feature-preview-content">
                             <p>新上线的社区论坛为用户提供了交流学习的平台，可讨论算法问题、分享历史知识和提出网站改进建议。</p>
-                            <a href="https://mingdynasty1.github.io/luntan/index.html" class="feature-link">访问社区论坛</a>
+                            <a href="https://mgdyqwq.com/luntan/index.html" class="feature-link">访问社区论坛</a>
                         </div>
                     </div>
                 </div>
@@ -1073,7 +1153,7 @@
                         </div>
                         <div class="contact-preview-content">
                             <p>新的联系我们页面提供了多种沟通渠道，让用户能够更方便地与我们取得联系，分享想法或报告问题。</p>
-                            <a href="https://MingDynasty1.github.io/contact-us-MgDy.html" class="contact-link">访问联系我们页面</a>
+                            <a href="https://mgdyqwq.com/contact-us-MgDy.html" class="contact-link">访问联系我们页面</a>
                         </div>
                     </div>
                 </div>
@@ -1102,20 +1182,20 @@
                                 <div class="blog-item-preview">
                                     <h4>P10702 题解</h4>
                                     <p>对P10702问题的题解</p>
-                                    <a href="https://MingDynasty1.github.io/blog/MingDynasty/P10702.html" class="blog-link">阅读全文 →</a>
+                                    <a href="https://mgdyqwq.com/blog/MingDynasty/P10702.html" class="blog-link">阅读全文 →</a>
                                 </div>
                                 <div class="blog-item-preview">
                                     <h4>B4311 题解</h4>
                                     <p>对B4311问题的详细解析与解决方案</p>
-                                    <a href="https://MingDynasty1.github.io/blog/MingDynasty/B4311.html" class="blog-link">阅读全文 →</a>
+                                    <a href="https://mgdyqwq.com/blog/MingDynasty/B4311.html" class="blog-link">阅读全文 →</a>
                                 </div>
                                 <div class="blog-item-preview">
                                     <h4>CF366B 题解</h4>
                                     <p>对CF366B问题的深入分析与多种解法比较</p>
-                                    <a href="https://MingDynasty1.github.io/blog/MingDynasty/CF366B.html" class="blog-link">阅读全文 →</a>
+                                    <a href="https://mgdyqwq.com/blog/MingDynasty/CF366B.html" class="blog-link">阅读全文 →</a>
                                 </div>
                             </div>
-                            <a href="https://MingDynasty1.github.io/blog/" class="feature-link">访问皇帝的博客</a>
+                            <a href="https://mgdyqwq.com/blog/" class="feature-link">访问皇帝的博客</a>
                         </div>
                     </div>
                 </div>
@@ -1139,7 +1219,7 @@
                         </div>
                         <div class="feature-preview-content">
                             <p>大明历史&模拟器是一个交互式功能，让用户可以探索明朝的兴衰历程，并通过模拟器体验不同历史决策的影响。</p>
-                            <a href="https://mingdynasty1.github.io/dmgame.html" class="feature-link">体验大明历史&模拟器</a>
+                            <a href="https://mgdyqwq.com/dmgame.html" class="feature-link">体验大明历史&模拟器</a>
                         </div>
                     </div>
                 </div>
@@ -1286,5 +1366,6 @@
             themeToggle.checked = true;
         }
     </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"79ab17b38e4c4bf48892ae460ba29fb9","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
